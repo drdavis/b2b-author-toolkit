@@ -24,6 +24,7 @@ This folder is the working home of [Author name]'s book. Read this file before d
 - `Drafts/`: `Ch01 v1.md`, `Ch01 v2.md`. Never overwrite an earlier version.
 - `Research/`: raw material, never edited. `Transcripts/` for interviews, `Author/` for the author's own dictation and samples, `Sources/` for articles, reports and books, `Online/` for Reddit, X and LinkedIn runs, `Studies/` for published statistics and studies. `Quote Bank.md` holds the best lines.
 - `01 Planning/Parking Lot.md`: every idea that doesn't fit the current chapter, with where it belongs. Nothing the author says is dropped.
+- `Workshops/`: if the book is taught live, each workshop's outline, deck and workbook, one version per file. `01 Planning/Workshop to Book Map.md` records how each workshop changes the book's structure.
 
 ## Writing rules
 - The author's voice: use the `author-voice` skill (built by `/voice-capture`). If it doesn't exist yet, say so before drafting.
