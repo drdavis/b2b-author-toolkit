@@ -102,7 +102,7 @@ With the mind map and outline done (steps 1 and 2), each chapter goes through a 
 - **Write** your stories and arguments, save them to `Research/Author/` and run `/ingest-author N`.
 - **Dictate.** `/dictation-questions N` writes the questions only you can answer. Talk through them and run `/ingest-author N` on the recording.
 - **Interview** clients and peers: `/prep-interview Name`, the call, then `/ingest-interview Name`.
-- **Hold workshops.** Teach a part of the book live, record it, and run `/ingest-interview Workshop 1` on the transcript. How to run one is in `01 Planning/How We Write This Book.md`.
+- **Hold workshops.** Teach a part of the book live, record it, and run `/ingest-interview Workshop 1` on the transcript. That also runs the structure pass in `01 Planning/Workshop to Book Map.md`, so the workshops settle the book's final outline. How to run one is in `01 Planning/How We Write This Book.md`.
 
 Then, for each chapter:
 

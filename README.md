@@ -56,13 +56,13 @@ The full walkthrough, with every click, is in **[docs/getting-started.md](docs/g
 
 1. **Mind map** the whole book on one page.
 2. **Outline** it, one note per chapter.
-3. **Write a first draft** of each chapter: write it, dictate it, or teach it live in a workshop and bring the recording in. Gaps stay marked, never invented.
+3. **Write a first draft** of each chapter: write it, dictate it, or teach it live in a workshop and bring the recording in. Gaps stay marked, never invented. If you teach it, the workshops also settle the final outline.
 4. **Interview** people who match your reader, to capture stories and exact quotes and to test whether each chapter's idea holds up.
 5. **Research quotes and statistics**, each one read at its source, with ready endnotes.
 6. **Refine** each chapter, taking in the interviews and the research in one revision.
 7. **Check** every quote against its source, every number for its date, and every page for AI-sounding writing.
 
-Interviews and research run side by side, and steps 4 to 6 repeat as new material comes in. Research comes before refining so one revision takes in both, and so a claim that doesn't hold up gets cut before you polish it. Some experts think best with an audience in front of them, and a few workshops, one per part of the book, can fill many of the gaps only you can fill.
+Interviews and research run side by side, and steps 4 to 6 repeat as new material comes in. Research comes before refining so one revision takes in both, and so a claim that doesn't hold up gets cut before you polish it. Some experts think best with an audience in front of them, and a few workshops, one per part of the book, can fill many of the gaps only you can fill. They test the structure too: after each one, a structure pass lays the deck and workbook over the chapters, and after the last one the book's outline is final.
 
 One thing not to put off: the day you settle on a title, buy the domain for it, before anyone hears the title in public. Once a title is out, someone can register it first, and you're left with a second-best address for your book. The author website can come later.
 
