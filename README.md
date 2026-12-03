@@ -99,6 +99,10 @@ Type these in Claude's Code tab with your book folder open.
 
 How the pieces fit together is in **[docs/how-it-works.md](docs/how-it-works.md)**.
 
+## After the book: a fable edition
+
+The `fable` folder turns your manuscript into a short business fable that teaches the same method, with its own shortcuts: `/start-fable`, `/draft-fable` and `/check-threads`. How it works is in **[docs/fable.md](docs/fable.md)**.
+
 ## The rules it keeps for you
 
 These are built in, because a business book lives or dies on trust:
