@@ -22,7 +22,7 @@ This folder is the working home of [Author name]'s book. Read this file before d
 - `02 Interviews/`: the Interview Guide, one `Prep - Name.md` before each interview, and one note per interview with its coded findings.
 - `Chapters/`: one note per chapter in the shape of `01 Planning/Chapter Template.md`. Drafts never go here.
 - `Drafts/`: `Ch01 v1.md`, `Ch01 v2.md`. Never overwrite an earlier version.
-- `Research/`: raw material, never edited. `Transcripts/` for interviews, `Author/` for the author's own dictation and samples, `Sources/` for articles, reports and books, `Online/` for Reddit, X and LinkedIn runs, `Studies/` for published statistics and studies. `Quote Bank.md` holds the best lines.
+- `Research/`: raw material, never edited. `Transcripts/` for interviews, `Author/` for the author's own dictation and samples, `Sources/` for articles, reports and books, `Online/` for Reddit, X and LinkedIn runs, `Fact Checks/` for the dated fact-check reports, `Studies/` for published statistics and studies. `Quote Bank.md` holds the best lines.
 - `01 Planning/Parking Lot.md`: every idea that doesn't fit the current chapter, with where it belongs. Nothing the author says is dropped.
 - `Workshops/`: if the book is taught live, each workshop's outline, deck and workbook, one version per file. `01 Planning/Workshop to Book Map.md` records how each workshop changes the book's structure.
 
@@ -42,6 +42,7 @@ This folder is the working home of [Author name]'s book. Read this file before d
 - Name an interviewee in the manuscript only when their consent is recorded as yes. Until then, describe them by role.
 - Anonymize Reddit, X, LinkedIn and community quotes in the manuscript unless the person gave permission. Handles stay in `Research/`.
 - Never invent interviews, numbers or client stories. If a chapter needs a story that doesn't exist yet, write `[STORY NEEDED: ...]` and add it to the chapter's `## Still needed` list.
+- Before a chapter, slide or post goes out, `/fact-check` opens the source for every external fact in it. A claim is confirmed only by a page someone opened, never from memory, and a claim no source supports becomes the author's own observation, stated as one, or comes out. The ledger is `01 Planning/Fact Ledger.md`.
 - After any job that adds or changes quotes, run the quote checker: `python3 -I .claude/skills/check-chapter/check_quotes.py "$PWD"`. It prints `[]` when every quote matches. Fix anything it lists before finishing.
 
 ## Theme codes
@@ -49,6 +50,6 @@ The problems the reader has, coded so every quote and story can be sorted. `/set
 A [theme]; B [theme]; C [theme]; D [theme]; E [theme]; F [theme]; G [theme]; H [theme]; I [theme]; J other.
 
 ## Working with Claude
-- Never use subagents to draft chapter prose. Use them for coding research and checking drafts.
+- Never use subagents to draft chapter prose. Use them for coding research and for checking drafts and facts.
 - Ask before deleting or moving anything.
 - When the title is settled (a title row goes into `Decisions.md`), tell [Author name] to buy the domain for it that day, before the title is said in public, and keep it first in Next in order in `00 Start Here.md` until they confirm. The website can come later.

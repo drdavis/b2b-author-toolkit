@@ -60,7 +60,7 @@ The full walkthrough, with every click, is in **[docs/getting-started.md](docs/g
 4. **Interview** people who match your reader, to capture stories and exact quotes and to test whether each chapter's idea holds up.
 5. **Research quotes and statistics**, each one read at its source, with ready endnotes.
 6. **Refine** each chapter, taking in the interviews and the research in one revision.
-7. **Check** every quote against its source, every number for its date, and every page for AI-sounding writing.
+7. **Check** every quote against its source, every fact against a source someone opened, every number for its date, and every page for AI-sounding writing.
 
 Interviews and research run side by side, and steps 4 to 6 repeat as new material comes in. Research comes before refining so one revision takes in both, and so a claim that doesn't hold up gets cut before you polish it. Some experts think best with an audience in front of them, and a few workshops, one per part of the book, can fill many of the gaps only you can fill. They test the structure too: after each one, a structure pass lays the deck and workbook over the chapters, and after the last one the book's outline is final.
 
@@ -91,6 +91,7 @@ Type these in Claude's Code tab with your book folder open.
 | 6. Refine | `/quote-plan` | Places one key quote, one anchor and at most three interview voices in each chapter |
 | | `/revise N notes` | Applies your notes and the new material as a new version; nothing is overwritten |
 | 7. Check | `/check-chapter N` | An independent agent checks every quote, number and rule |
+| | `/fact-check N` | Opens the source for every factual claim in a chapter, workshop file or post, gives each one a verdict, settles what public sources can, and keeps a Fact Ledger |
 | | `/humanizer` | Rewrites AI-sounding passages so they read like you, without changing what they say |
 | Run it | `/status` | Where the book stands, which step each chapter is at, and the single most useful next step |
 | | `/wrap` | Ends the session and updates the status pages and log |
@@ -108,6 +109,7 @@ These are built in, because a business book lives or dies on trust:
 - Nothing is invented. A missing story becomes `[STORY NEEDED]`, not a made-up client.
 - Raw material is never edited. Drafts are never overwritten.
 - Every statistic gets a date.
+- Every fact is checked against a source someone opened, never from memory. A claim no source supports becomes your own observation, stated as one, or comes out.
 - No AI slop. Every draft is checked against 24 AI writing tells (staged contrasts, one-line closers, stock words like "delve" and "crucial", dashes everywhere), and a scan flags the ones a script can find. The list is adapted from Siqi Chen's [humanizer](https://github.com/blader/humanizer) v4.0.0 (MIT), which draws on Wikipedia's "Signs of AI writing". The humanizer skill itself is included too, unchanged with its license, as `/humanizer`, for rewriting whatever the check flags.
 
 ## About

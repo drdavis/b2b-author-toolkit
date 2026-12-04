@@ -75,6 +75,18 @@ python3 -I .claude/skills/check-chapter/check_quotes.py "$PWD"
 
 `/check-chapter` goes further. It hands the draft to a separate checking agent that didn't write it, so the review isn't marking its own homework.
 
+## Why facts get their own check
+
+A quote can be exact and still say something that isn't true, and a true number can be stretched until it says more than its source does. `/fact-check` asks the other question: is this so? A small scanner, `claims.py`, lists every sentence with a figure, a date, a study or a named person or firm in it, so nothing gets skipped, and it over-lists on purpose:
+
+```
+python3 -I .claude/skills/fact-check/claims.py "Drafts/Ch03 v2.md"
+```
+
+Then a checking agent that didn't write the draft opens the source for each outside claim: the publisher's own page, report or paper, never a search result or an article that repeats the number. It compares the number, who was asked, what was measured and the date. Interview lines are checked against the transcript, your own stories are marked as yours, plan figures like minutes and weeks are added up, and the same fact has to match wherever it appears. Each claim gets one verdict, from Confirmed to Wrong, Overstated or Second-hand only, with the source's exact words and the fix.
+
+The results go to `Research/Fact Checks/`, and the running list of printed facts and their sources is `01 Planning/Fact Ledger.md`. Then it settles what it can with public sources: it keeps the line, changes it as little as possible in a new version, says plainly that it's your observation, or cuts it, and checks the changed lines again. Only what you alone could know comes back to you. It works on workshop slides, workbooks, posts and sign-up pages too, because those go out first.
+
 ## One job per session
 
 Each session does one thing (ingest one interview, brief one chapter, draft one chapter) and ends with `/wrap`. That keeps Claude's working memory clean and keeps the Session Log honest, and the Session Log becomes a record of how the whole book got built.
