@@ -45,6 +45,10 @@ After every draft, Claude updates the thread notes, the Story Bible and Start He
 
 - **The AI-tells scan.** The same scan the book uses, run from the book folder with `--dialogue`, because in a fable most of the words sit inside quotation marks and the scan skips quotes unless it's told otherwise.
 
+### The editing loops
+
+Once every chapter is drafted and approved, the fable gets the book's three loops, tuned for a story: `/edit-clarity N` (where am I, who's talking, why did she do that, did the lesson land), `/edit-brevity N` (the same beat twice, a lesson explained twice, but never a planted detail or the jokes) and `/edit-threads`, which reads the thread notes and the drafts' `threads:` properties to flag a thread that comes back after two or more chapters away, so the chapter can give the reader a reminder beat, and threads whose payoff chapter is drafted but still marked open.
+
 ## The rules it keeps
 
 - The manuscript is the source of truth. The fable teaches nothing the book doesn't, and real-world numbers need a source in the book or a `[STAT: ...]` placeholder.
