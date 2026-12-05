@@ -47,7 +47,7 @@ After every draft, Claude updates the thread notes, the Story Bible and Start He
 
 ### The editing loops
 
-Once every chapter is drafted and approved, the fable gets the book's three loops, tuned for a story: `/edit-clarity N` (where am I, who's talking, why did she do that, did the lesson land), `/edit-brevity N` (the same beat twice, a lesson explained twice, but never a planted detail or the jokes) and `/edit-threads`, which reads the thread notes and the drafts' `threads:` properties to flag a thread that comes back after two or more chapters away, so the chapter can give the reader a reminder beat, and threads whose payoff chapter is drafted but still marked open.
+Once every chapter is drafted and approved, the fable gets the book's three loops, tuned for a story: `/edit-clarity N` (where am I, who's talking, why did she do that, did the lesson land), `/edit-brevity N` (the same beat twice, a lesson explained twice, but never a planted detail or the jokes) and `/edit-threads`, which reads the thread notes and the drafts' `threads:` properties to flag a thread that comes back after two or more chapters away, so the chapter can give the reader a reminder beat, and threads whose payoff chapter is drafted but still marked open. A fourth, `/edit-workbook N`, has a first-time reader try to fill in each chapter's Workbook Page. Its first job is a rule the fable needs once: where readers write their answers (a notebook kept for the book, lines on the page). The author decides it, it goes in CLAUDE.md, and every page follows it.
 
 ## The rules it keeps
 
