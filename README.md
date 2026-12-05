@@ -59,7 +59,7 @@ The full walkthrough, with every click, is in **[docs/getting-started.md](docs/g
 3. **Write a first draft** of each chapter: write it, dictate it, or teach it live in a workshop and bring the recording in. Gaps stay marked, never invented. If you teach it, the workshops also settle the final outline.
 4. **Interview** people who match your reader, to capture stories and exact quotes and to test whether each chapter's idea holds up.
 5. **Research quotes and statistics**, each one read at its source, with ready endnotes.
-6. **Refine** each chapter, taking in the interviews and the research in one revision.
+6. **Refine** each chapter, taking in the interviews and the research in one revision, then run the editing loops: clarity, brevity, the threads that run between chapters, and a fill-in test of every workbook page.
 7. **Check** every quote against its source, every number for its date, and every page for AI-sounding writing.
 
 Interviews and research run side by side, and steps 4 to 6 repeat as new material comes in. Research comes before refining so one revision takes in both, and so a claim that doesn't hold up gets cut before you polish it. Some experts think best with an audience in front of them, and a few workshops, one per part of the book, can fill many of the gaps only you can fill. They test the structure too: after each one, a structure pass lays the deck and workbook over the chapters, and after the last one the book's outline is final.
@@ -90,6 +90,10 @@ Type these in Claude's Code tab with your book folder open.
 | | `/ingest-source file` | Reads an article, report or PDF and feeds what's useful into the chapters |
 | 6. Refine | `/quote-plan` | Places one key quote, one anchor and at most three interview voices in each chapter |
 | | `/revise N notes` | Applies your notes and the new material as a new version; nothing is overwritten |
+| | `/edit-clarity N` | Editing loop 1: a cold reader finds where the idea got lost, and the new version adds the clarity |
+| | `/edit-brevity N` | Editing loop 2: as short as it can be while it stays clear |
+| | `/edit-threads` | Editing loop 3: across the book, every idea opened gets closed, and one that returns chapters later reminds the reader |
+| | `/edit-workbook N` | Editing loop 4: a first-time reader tries to fill in every workbook page and exercise with a pen; the new version answers each "what goes here?" |
 | 7. Check | `/check-chapter N` | An independent agent checks every quote, number and rule |
 | | `/humanizer` | Rewrites AI-sounding passages so they read like you, without changing what they say |
 | Run it | `/status` | Where the book stands, which step each chapter is at, and the single most useful next step |
@@ -101,7 +105,7 @@ How the pieces fit together is in **[docs/how-it-works.md](docs/how-it-works.md)
 
 ## After the book: a fable edition
 
-The `fable` folder turns your manuscript into a short business fable that teaches the same method, with its own shortcuts: `/start-fable`, `/draft-fable` and `/check-threads`. How it works is in **[docs/fable.md](docs/fable.md)**.
+The `fable` folder turns your manuscript into a short business fable that teaches the same method, with its own shortcuts: `/start-fable`, `/draft-fable` and `/check-threads`, and the same editing loops, tuned for a story, including the workbook loop for each chapter's Workbook Page. How it works is in **[docs/fable.md](docs/fable.md)**.
 
 ## The rules it keeps for you
 

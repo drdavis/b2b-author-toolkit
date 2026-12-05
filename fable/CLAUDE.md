@@ -43,3 +43,6 @@ This folder holds the fable edition of [Author name]'s book *[Nonfiction title]*
 ## Working with Claude
 - Never use subagents to draft fable prose. Use them for checking drafts.
 - Ask before deleting or moving anything.
+
+## Editing loops
+Once every chapter is drafted and approved, three loops, in order: `/edit-clarity N` (a cold reader finds where the story or lesson gets lost; the new version adds clarity), `/edit-brevity N` (as short as it can be while it stays clear), and, when every chapter has had both, `/edit-threads` across the fable (every thread planted pays off, and a thread that returns chapters later reminds the reader). A fourth, `/edit-workbook N` (or `closing`), runs on each chapter after loops 1 and 2: a first-time reader tries to fill in the Workbook Page with a pen, and the new version answers every "what goes here?". The cold reader and the first-timer are in `.claude/agents/`.

@@ -75,6 +75,18 @@ python3 -I .claude/skills/check-chapter/check_quotes.py "$PWD"
 
 `/check-chapter` goes further. It hands the draft to a separate checking agent that didn't write it, so the review isn't marking its own homework.
 
+## Three editing loops
+
+A first draft says what you meant to say, mostly. The editing loops find the rest, in an order that matters:
+
+1. **Clarity** (`/edit-clarity N`). A cold-reader agent reads the chapter knowing only what earlier chapters taught. It says what it took the point to be, where it got lost, where it skimmed, and what it left hanging. If its point isn't your point, something got lost between the idea and the page. Claude adds the missing gloss, step or link in a new version, and the cold reader checks again.
+2. **Brevity** (`/edit-brevity N`). Only now does anything get cut: the same point made twice, a second example, a section ending that repeats the section. A small scan flags long sentences and repeated phrases. Everything loop 1 added stays, and the cold reader reads once more to catch a cut that went too far. Cutting before the gaps are found cuts the wrong things.
+3. **Threads** (`/edit-threads`). The first two loops work inside one chapter. This one works between them. `01 Planning/Thread Map.md` lists every idea, term, person and promise: where it opens, where it closes, the words that mark it. A scan shows where each one appears, flags an idea that comes back after two or more chapters away with no reminder nearby (Chapter 3 to Chapter 6), an idea used before it's explained, a thread that never closes, and every "more on this in Chapter 9" to check. Claude reads each flag before fixing it, because the scan finds words, not meaning.
+
+4. **Workbook** (`/edit-workbook N`, or a file such as a workshop workbook). A cold read finds where a reader gets lost; it doesn't test whether they can do the exercises. Here a first-timer agent, with a made-up practice to answer for, tries to fill in every blank, table cell, checkbox and "write down" line with a pen. For each one it says what it thinks goes there, writes a sample answer, and names what stopped it: no room to write, no amount, no example, an input from somewhere it can't find, a checkbox whose meaning isn't clear, no word on where the answer goes next. A small scan lists every field and flags the obvious gaps first. Run it after loops 1 and 2, so brevity can't cut the instructions it adds. If you find yourself asking "what goes there?", so will your reader.
+
+Each loop writes new versions, so nothing is lost and every change is listed at the top of the draft.
+
 ## One job per session
 
 Each session does one thing (ingest one interview, brief one chapter, draft one chapter) and ends with `/wrap`. That keeps Claude's working memory clean and keeps the Session Log honest, and the Session Log becomes a record of how the whole book got built.
