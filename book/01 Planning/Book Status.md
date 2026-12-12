@@ -9,3 +9,7 @@ One row per chapter. Claude updates this at the end of every session. The Book M
 
 | Ch | Title | Layer | Next step | Blocked by |
 | --- | --- | --- | --- | --- |
+
+## Publishing and launch
+
+Not planned. Use `/launch-plan` once the reader and promise are clear. Keep this workstream separate from chapter layers.

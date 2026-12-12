@@ -1,0 +1,32 @@
+---
+name: launch-plan
+description: Build or revise a business book's publishing, launch and evergreen marketing plan from its reader, promise, business goals, resources and readiness
+argument-hint: "[optional: planning notes or a source file]"
+disable-model-invocation: true
+---
+
+Job: build a practical launch plan for this author's book. This is a parallel workstream, not a new chapter layer. Start early, but do not publish before the author approves the finished book. Do not rewrite manuscript material.
+
+1. Read `CLAUDE.md`, `00 Start Here.md`, `01 Planning/Book Brief.md`, `01 Planning/Decisions.md`, `01 Planning/Book Status.md` and the last five lines of `01 Planning/Session Log.md`. Read `01 Planning/Book Launch Plan.md` if it exists, and the [plan template](launch-plan-template.md). Consult `Research/Comparable Books.md` and `Bonuses/Bonus Status.md` only as needed. If the argument names a file, read it. Never publish or expose private author material.
+2. Interview the author one question at a time, skipping questions already answered in the project. Establish:
+   - Business goal (authority, reader impact, sales, leads, speaking, program enrollment or another outcome), success measures and time horizon.
+   - Reader, recognizable pain, promise, differentiation, comparable books and the next useful step after reading.
+   - Book count, working titles, formats, manuscript/editorial readiness, launch constraints, rights, regions and target dates.
+   - Existing audience and assets: email list, clients, communities, partners, podcasts, website, resources, publishing accounts, available ISBNs, CRM, audio and design tools. Use what the author already owns before recommending new purchases.
+   - Available cash budget, team capacity, accountable launch lead, willingness to offer discounts or free formats, and preferred distribution breadth.
+3. Research only the gaps that matter. When current public research is available, verify competitor metadata, prices, publisher/platform requirements, ad options and relevant partner audiences. Record URL, date, market and format beside each finding. Separate facts, vendor-reported claims, estimates and hypotheses. Do not invent keyword volumes, rankings, audience sizes, costs or conversion rates. If no research tool is available, mark the gap. Respect software licenses; use authorized interfaces and user-provided exports, not private APIs or unauthorized automation.
+4. Propose a plan using the template. Include:
+   - Positioning and success criteria for each title, and how multiple titles reinforce rather than compete with one another.
+   - A publishing readiness gate: professional editing, fact/quote/permission checks, cover and thumbnail tests, format-specific proofs, metadata, working resource links and author approval. Include audio adaptation, narration rights, accessibility, quality checks and retailer acceptance if audio is planned.
+   - A format-by-format distribution decision: owned versus platform-issued identifiers, exclusivity versus wide distribution, print/ebook/audio, retail/library/direct, costs, rights, duplicate listings, and free or paid access. No assumption that every format or platform needs an ISBN.
+   - A launch team recruitment plan with realistic conversion assumptions, relevant advance readers, editorial endorsements, a coordinator, private feedback, optional honest public reviews, partner introductions and a simple registration/follow-up process. Never require, reward, gate, script or selectively solicit favorable reviews. Keep private feedback and public reviews distinct; verify current retailer rules.
+   - A backward calendar with editorial gates, advance copies, optional quiet publication/soft launch, public launch windows, post-launch follow-up and a separate reader-value or business conversion event where appropriate. For multiple books, show separate dates and shared resources. Allow for platform processing and proof delivery. Keep dates provisional until dependencies are confirmed.
+   - Organic content, partner outreach, podcast appearances, events, newsletters, book retail promotions, paid ads, bulk/institutional distribution and evergreen repurposing. Prioritize channels by reader fit, not follower counts. If a bonus or giveaway is proposed, define genuine availability, fulfillment, consent and rules; never link it to a review. Preserve any promised free resources.
+   - A budget distinguishing editorial/production costs, owned assets, promotion tests and reserve. Separate book-sales economics from downstream business economics. Set test, stop and scale criteria, including contribution margin and attributable outcomes; do not promise bestseller status or revenue.
+   - A tracked reader journey with one useful next step, consent-aware follow-up, distinct partner links, sales/listening/community metrics where applicable, and a 14/30/60/90-day review cadence. Distinguish downloads, people, completions, leads and actual revenue. Use conservative scenarios rather than forecasts without evidence.
+   - A prioritized execution backlog with owner, relative deadline, dependency, acceptance criterion and status. Every task must have a measurable done condition.
+5. Show the author a concise summary of the proposed plan, assumptions and unresolved decisions. Ask what to change before writing. Do not treat proposed prices, dates or budgets as approved. If the author explicitly requests a draft without approval, save it marked draft; only record confirmed decisions in `Decisions.md`.
+6. Write or update `01 Planning/Book Launch Plan.md` using the template. Preserve existing confirmed decisions, author edits, task statuses and historical measurements. If a new recommendation conflicts with a decision, flag it rather than silently changing it. Keep the plan and private research in the author's project, not a shared or public toolkit repository.
+7. Update the launch section in `01 Planning/Book Status.md` and `00 Start Here.md` with current status, blockers, the next launch action and a link to the plan. Append confirmed decisions to `01 Planning/Decisions.md` and one session-log entry. Do not change chapter layers, drafts, evidence or the Blueprint unless separately requested.
+
+The skill plans and prepares; it does not buy services, send messages, create ads, enroll books in distribution programs, submit files, change prices or publish anything. Those are separate author-authorized actions. Finish with the plan location, the most important next action, and outstanding decisions.

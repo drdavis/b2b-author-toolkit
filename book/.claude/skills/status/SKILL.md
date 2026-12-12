@@ -12,4 +12,6 @@ Also read the Book Blueprint's Interview roster and Evidence map (not the whole 
 3. Material waiting to be ingested in `Research/`, and interviews scheduled or recorded but not yet ingested (from the Blueprint's Interview roster).
 4. The single most useful thing to do this week, following the seven steps, with the shortcut to run it.
 
+5. If a launch plan exists, read its one-page strategy, readiness and next-action/backlog sections only. Report launch status, blockers and the next launch action. If there is no plan yet and the reader and promise are clear, suggest `/launch-plan` as a parallel workstream. Do not treat publishing as a chapter layer.
+
 Don't change any files.

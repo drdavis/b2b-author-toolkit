@@ -115,6 +115,10 @@ Then, for each chapter:
 
 Do it before the title appears anywhere public: a post, a podcast, a sign-up page. Once it's out, someone can register it first, and you end up with a second-best address for your book. Buy the exact title if you can, plus a short version, and set them to renew automatically. Claude reminds you when a title goes into `Decisions.md`. The author website can come later.
 
+## 10. Plan the launch while you write
+
+Once your reader and promise are clear, run `/launch-plan` in your book folder. The skill reads your existing decisions, interviews you about goals and resources, and creates `01 Planning/Book Launch Plan.md` after you agree on the direction. This is a separate workstream, not a replacement for the seven writing steps. See [Planning your book launch](book-launch.md). You can return to the plan at any point; the author approves publishing and spending separately.
+
 ## When you get stuck
 
 Paste the step into Claude and ask it to walk you through it. It's good at that. If a shortcut doesn't show up when you type `/`, check that Claude's Code tab has your book folder open, not the vault above it.

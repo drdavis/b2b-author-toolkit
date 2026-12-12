@@ -38,6 +38,10 @@ flowchart LR
 
 Most books start as a pile of ideas. `/mind-map` gets the pile onto one page first, as an Obsidian Canvas you can see and rearrange, with anything still unsettled marked as a question. `/setup-book` turns that page into the outline: the chapter notes, the Blueprint and the status table. Each chapter then gets a first draft, by writing, dictating or teaching it live in a workshop, with gaps marked rather than invented. Workshops do a second job: each one tests that part's structure, and a structure pass afterwards (`01 Planning/Workshop to Book Map.md`) turns what worked in the room into the final outline. Interviews fill the gaps and test whether each chapter's idea holds up; research adds published numbers, each read at its source. One revision takes in both, and a final check matches every quote and number to its source. Steps 4 to 6 repeat as new material comes in, and each chapter moves through the six layers below.
 
+## Publishing and launch run in parallel
+
+`/launch-plan` creates a separate working plan in `01 Planning/Book Launch Plan.md`. It starts with the same reader and promise as the manuscript, then adds publication readiness, distribution, launch team, promotion, business outcomes and measurement. Preparation can begin before editing is finished; publication requires final approval. The chapter layers below do not change. [See the launch workflow](book-launch.md).
+
 ## The six layers a chapter moves through
 
 ```mermaid
