@@ -16,7 +16,7 @@ Not started. Run `/mind-map` in Claude's Code tab with this folder open.
 4. First draft: add your first material to `Research/` and run `/ingest-source`, `/ingest-interview` or `/ingest-author`, or start with `/dictation-questions`. Then each chapter goes on through interviews, research, refining and a check (the seven steps in [[How We Write This Book]]).
 
 ## Publishing and launch
-Not planned. Run `/launch-plan` after your reader and promise are clear; preparation can run alongside writing. See [[Book Launch Plan]] once created. Once the title and subtitle are final, `/cover` writes the [[Cover Brief]] for a designer.
+Not planned. Run `/launch-plan` after your reader and promise are clear; preparation can run alongside writing. See [[Book Launch Plan]] once created. Run `/book-to-business` to plan how the book brings in business; see [[Book to Business Plan]] once created. Once the title and subtitle are final, `/cover` writes the [[Cover Brief]] for a designer.
 
 ## Links
 - [[Book Mind Map.canvas|Book Mind Map]] · [[Book Blueprint]] · [[Book Brief]] · [[Book Status]] · [[Decisions]] · [[Session Log]] · [[Parking Lot]]

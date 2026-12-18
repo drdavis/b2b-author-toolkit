@@ -24,6 +24,7 @@ Here's what you get:
 - **Seven steps, in order.** `/mind-map` puts the whole book on one page in Obsidian, so you see its shape before you commit to chapters, and `/setup-book` turns the map into your outline. Then each chapter goes from first draft through interviews, research and refining to a final check, with a shortcut for every step.
 - **A publishing and launch plan.** `/launch-plan` turns your reader, business goals, publishing readiness, audience, distribution choices and budget into a measurable plan. Start while writing; publish only when the book is ready.
 - **A cover plan before the designer starts.** `/cover` writes a brief a designer can work from, drafts the back-cover copy, shows your cover's words at postage-stamp size on a shelf of other books, and estimates the spine, with every printer and store spec dated and sourced.
+- **From book to business.** `/book-to-business` takes you through Chandler Bolt's four steps for turning a business book into clients: decide the offer first, build the next steps into the book, launch it, then use it as your business card for a year.
 - **Your voice as a skill.** `/voice-capture` studies how you actually write and talk, then builds a voice profile Claude uses for every draft. You score it until it sounds like you.
 - **An evidence system.** Interviews, sources and online research get coded by theme and filed into the chapters they serve, with exact quotes and timestamps. A quote checker proves every quote matches its source.
 - **A writing pipeline.** Every chapter moves through the same layers: evidence, voice, brief, draft, revised, checked. One shortcut per step.
@@ -96,12 +97,13 @@ Type these in Claude's Code tab with your book folder open.
 | | `/humanizer` | Rewrites AI-sounding passages so they read like you, without changing what they say |
 | Publishing and launch | `/launch-plan` | Builds or revises a business-focused publication, promotion and evergreen plan, with a budget, readiness gates and an execution backlog |
 | | `/cover` | Plans the cover before a designer starts: the brief, the back-cover copy, a shelf test at thumbnail size, the spine estimate and dated specs; then checks the designer's concepts |
+| | `/book-to-business` | Chandler Bolt's four steps for turning the book into business: the offer first, next steps inside the book, the launch, and a year of using the book as your business card |
 | Run it | `/status` | Where the book stands, which step each chapter is at, and the single most useful next step |
 | | `/wrap` | Ends the session and updates the status pages and log |
 | | `/lint` | Monthly health check: gaps, contradictions, loose ends |
 | | `/bonus Name` | Plans or builds a reader bonus: an assessment, worksheet or checklist |
 
-For the publication and launch workflow, see **[Planning your book launch](docs/book-launch.md)**. The seven manuscript steps remain unchanged; launch preparation runs alongside them.
+For the publication and launch workflow, see **[Planning your book launch](docs/book-launch.md)**. The seven manuscript steps remain unchanged; launch preparation runs alongside them. `/book-to-business` follows the steps in Chandler Bolt's *Millionaire Author Plan* videos (Self-Publishing School), put in our own words and fitted to this toolkit's rules; it makes no income promise.
 
 How the pieces fit together is in **[docs/how-it-works.md](docs/how-it-works.md)**.
 
