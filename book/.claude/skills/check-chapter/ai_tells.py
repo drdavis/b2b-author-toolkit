@@ -1,9 +1,10 @@
 """Flag word-level AI tells in chapter drafts (the patterns are in ai-tells.md).
 
-Usage: python3 -I .claude/skills/check-chapter/ai_tells.py "$PWD" [Drafts/file.md ...] [--selftest]
+Usage: python3 -I .claude/skills/check-chapter/ai_tells.py "$PWD" [Drafts/file.md ...] [--dialogue] [--selftest]
 With no files named, scans the latest version of each piece in Drafts/.
 Skips front matter, blockquote lines (draft notes, epigraphs), anything inside double quotes
-and [MARKER: ...] notes, so exact quotes are never flagged. "To fix" lines should be fixed or
+and [MARKER: ...] notes, so exact quotes are never flagged. --dialogue scans inside double quotes
+too, for fiction, where the quotes are invented dialogue. "To fix" lines should be fixed or
 kept on purpose; hints only matter in clusters. Shapes (triads, closers after a story) need a reader.
 """
 import re
@@ -35,7 +36,7 @@ QUOTED = re.compile(r'"[^"]*"|“[^”]*”')
 MARKER = re.compile(r"\[[A-Z][A-Z ]*(?::[^\]]*)?\]")
 
 
-def scan(text):
+def scan(text, dialogue=False):
     hits, starters, front = [], [], False
     for n, line in enumerate(text.splitlines(), 1):
         if n == 1 and line.strip() == "---":
@@ -46,14 +47,16 @@ def scan(text):
             continue
         if line.lstrip().startswith(">"):
             continue
-        prose = QUOTED.sub('""', MARKER.sub("", line))
+        prose = MARKER.sub("", line)
+        if not dialogue:
+            prose = QUOTED.sub('""', prose)
         hits += [(n, label, fix, m.group(0)) for label, fix, rx in PATTERNS for m in rx.finditer(prose)]
         starters += [n for _ in STARTERS.finditer(prose)]
     return hits, starters
 
 
-def report(path):
-    hits, starters = scan(path.read_text(encoding="utf-8"))
+def report(path, dialogue=False):
+    hits, starters = scan(path.read_text(encoding="utf-8"), dialogue)
     fix = [h for h in hits if h[2]]
     hints = {}
     for n, label, to_fix, word in hits:
@@ -97,6 +100,7 @@ def selftest():
     assert not [h for h in hits if h[0] in (2, 3, 5, 7, 8, 10)], hits
     assert starters == [8, 8, 8], starters
     assert [h[1] for h in hits if h[0] == 12] == ["4 run-up", "2 closer (if it restates)"], hits
+    assert [h[3] for h in scan(sample, dialogue=True)[0] if h[0] == 7] == ["!", "actually", "crucial"]
     assert [p.name for p in latest_fixture()] == ["Ch01 v10.md", "Ch02 v2.md"]
     print("selftest ok")
 
@@ -114,6 +118,8 @@ if __name__ == "__main__":
         selftest()
         sys.exit()
     root = Path(sys.argv[1]) if len(sys.argv) > 1 else Path.cwd()
-    files = [Path(a) if Path(a).is_absolute() else root / a for a in sys.argv[2:]] or latest(root / "Drafts")
+    dialogue = "--dialogue" in sys.argv
+    names = [a for a in sys.argv[2:] if a != "--dialogue"]
+    files = [Path(a) if Path(a).is_absolute() else root / a for a in names] or latest(root / "Drafts")
     for f in files:
-        report(f)
+        report(f, dialogue)
