@@ -14,7 +14,7 @@ The method every shortcut follows. Change it to fit your book, but change it her
 4. **Interview.** `/prep-interview Name`, the call, then `/ingest-interview Name`. Interviews capture stories and exact quotes that fit each chapter, and they test the book: if a chapter's idea doesn't hold for the people it's for, change the outline, not just the wording.
 5. **Research quotes and statistics.** `/research-stats` finds published numbers and studies, read at the source, with ready endnotes. `/research-run` collects what readers say online, and `/ingest-source` reads a report you already have. This fills the `[CHECK: ...]` markers; a claim no source supports is stated as your own experience.
 6. **Refine.** `/quote-plan` places the best quotes, then `/revise N` writes the next version with the interviews and research taken in at once. Nothing is overwritten.
-7. **Check.** `/check-chapter N` matches every quote to its source, dates every number and runs the AI-tells scan; `/humanizer` fixes what still sounds machine-made.
+7. **Check.** `/check-chapter N` matches every quote to its source, dates every number and runs the AI-tells scan; `/fact-check N` opens the source for every factual claim and keeps the Fact Ledger; `/humanizer` fixes what still sounds machine-made. Workshop slides, workbooks and posts get the fact check before they go out.
 
 Steps 4 and 5 run side by side, and steps 4 to 6 repeat as material arrives: draft before every interview is in, and refine when two or three new pieces have piled up. Research comes before refining so one revision takes in both, and so a claim that doesn't hold up gets cut before it's polished.
 
@@ -46,7 +46,7 @@ Every chapter moves through the same six layers. The `layer` property on the cha
 | brief | A one-page plan for the chapter exists and passes the quality gate | `/brief` |
 | draft | A first draft exists in `Drafts/` | `/draft` |
 | revised | The author's notes are applied | `/revise` |
-| checked | An independent check found no unmatched quotes or rule breaks | `/check-chapter` |
+| checked | An independent check found no unmatched quotes or rule breaks, and the fact check found nothing wrong | `/check-chapter`, `/fact-check` |
 
 The order matters. Evidence and voice come before the brief, and the brief comes before the draft. A draft written without evidence reads like everyone else's book. A draft written without the author's own stories doesn't sound like the author.
 

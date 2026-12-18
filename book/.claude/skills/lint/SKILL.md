@@ -13,7 +13,7 @@ Find and report:
 2. People, sources or ideas mentioned in notes that have no note of their own or aren't linked.
 3. Orphans: notes nothing links to.
 4. Contradictions between notes or between sources.
-5. Claims or statistics that are undated or may be outdated by newer sources.
+5. Claims or statistics that are undated or may be outdated by newer sources, and Fact Ledger rows not checked in 90 days.
 6. Quotes the quote checker flags (run it).
 7. Parking Lot ideas that now have an obvious home.
 8. Chapters whose draft is older than material added to their note since.
