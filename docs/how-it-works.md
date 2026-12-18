@@ -42,6 +42,8 @@ Most books start as a pile of ideas. `/mind-map` gets the pile onto one page fir
 
 `/launch-plan` creates a separate working plan in `01 Planning/Book Launch Plan.md`. It starts with the same reader and promise as the manuscript, then adds publication readiness, distribution, launch team, promotion, business outcomes and measurement. Preparation can begin before editing is finished; publication requires final approval. The chapter layers below do not change. [See the launch workflow](book-launch.md).
 
+`/book-to-business` plans how the book brings in business, following Chandler Bolt's four steps: decide the offer first, place the next steps inside the book, launch, and keep using the book for a year. It writes `01 Planning/Book to Business Plan.md` and hands the launch calendar to `/launch-plan`.
+
 ## The six layers a chapter moves through
 
 ```mermaid
