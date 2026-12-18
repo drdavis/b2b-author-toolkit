@@ -23,6 +23,7 @@ Here's what you get:
 - **A book folder Claude reads every session.** It already knows your reader, your framework, your rules and where you left off. You explain it once.
 - **Seven steps, in order.** `/mind-map` puts the whole book on one page in Obsidian, so you see its shape before you commit to chapters, and `/setup-book` turns the map into your outline. Then each chapter goes from first draft through interviews, research and refining to a final check, with a shortcut for every step.
 - **A publishing and launch plan.** `/launch-plan` turns your reader, business goals, publishing readiness, audience, distribution choices and budget into a measurable plan. Start while writing; publish only when the book is ready.
+- **A cover plan before the designer starts.** `/cover` writes a brief a designer can work from, drafts the back-cover copy, shows your cover's words at postage-stamp size on a shelf of other books, and estimates the spine, with every printer and store spec dated and sourced.
 - **From book to business.** `/book-to-business` takes you through Chandler Bolt's four steps for turning a business book into clients: decide the offer first, build the next steps into the book, launch it, then use it as your business card for a year.
 - **Your voice as a skill.** `/voice-capture` studies how you actually write and talk, then builds a voice profile Claude uses for every draft. You score it until it sounds like you.
 - **An evidence system.** Interviews, sources and online research get coded by theme and filed into the chapters they serve, with exact quotes and timestamps. A quote checker proves every quote matches its source.
@@ -95,6 +96,7 @@ Type these in Claude's Code tab with your book folder open.
 | 7. Check | `/check-chapter N` | An independent agent checks every quote, number and rule |
 | | `/humanizer` | Rewrites AI-sounding passages so they read like you, without changing what they say |
 | Publishing and launch | `/launch-plan` | Builds or revises a business-focused publication, promotion and evergreen plan, with a budget, readiness gates and an execution backlog |
+| | `/cover` | Plans the cover before a designer starts: the brief, the back-cover copy, a shelf test at thumbnail size, the spine estimate and dated specs; then checks the designer's concepts |
 | | `/book-to-business` | Chandler Bolt's four steps for turning the book into business: the offer first, next steps inside the book, the launch, and a year of using the book as your business card |
 | Run it | `/status` | Where the book stands, which step each chapter is at, and the single most useful next step |
 | | `/wrap` | Ends the session and updates the status pages and log |

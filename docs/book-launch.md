@@ -24,3 +24,14 @@ Use the author-owned tools you already have wherever they fit. Verify current ma
 Copy the new `.claude/skills/launch-plan/` folder into your own book folder. The existing writing skills still work. Optionally add a Publishing and launch section to your Start Here and Book Status notes with a link to the generated plan; the launch skill will maintain those sections. Do not overwrite your customized instructions, manuscript or planning notes with blank templates.
 
 The template lives in [launch-plan-template.md](../book/.claude/skills/launch-plan/launch-plan-template.md).
+
+## Planning the cover
+
+Run `/cover` once your title and subtitle are final. It plans the cover; a designer draws it.
+
+- **The brief.** `Cover/Cover Brief.md` is one page a designer can work from: what the book is and who it's for, the shelf it sits on and the color that will stand apart there, covers you like, the exact front, spine and back text, the layout, what to avoid, what the designer delivers and the specs.
+- **The back cover.** `Cover/Back Cover Copy.md`: a headline, about 150 words in your voice, a short author note, and only the endorsements you have in writing.
+- **The shelf test.** `/cover sheet` sets your cover's words in plain type and shows them at store-page, search-result and postage-stamp size, and in a row with screenshots of your shelf that you save in `Cover/Shelf/`. When the designer's concepts arrive, it shows them the same way, in color and in gray.
+- **The spine and the specs.** `/cover specs` estimates the spine from your page count and paper, and prints the print, ebook and audiobook cover numbers, each with its source and the date it was checked. The final spine always comes from your printer's own cover template.
+
+A cover is an advertisement, not a piece of art: it has to tell the right reader what the book is and that it's for them, at the size of a postage stamp, in about three seconds. The concepts are judged against seven plain checks and a three-second test with ten people who match your reader. You choose. For the designer, look for a book-cover specialist whose portfolio has covers in your category. The skill never contacts or pays a designer, uploads files or publishes anything.
