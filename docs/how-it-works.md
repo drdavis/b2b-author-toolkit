@@ -40,7 +40,7 @@ Most books start as a pile of ideas. `/mind-map` gets the pile onto one page fir
 
 ## Publishing and launch run in parallel
 
-`/launch-plan` creates a separate working plan in `01 Planning/Book Launch Plan.md`. It starts with the same reader and promise as the manuscript, then adds publication readiness, distribution, launch team, promotion, business outcomes and measurement. Preparation can begin before editing is finished; publication requires final approval. The chapter layers below do not change. [See the launch workflow](book-launch.md).
+`/launch-plan` creates a separate working plan in `01 Planning/Book Launch Plan.md`. It starts with the same reader and promise as the manuscript, then adds publication readiness, distribution, launch team, promotion, business outcomes and measurement. Preparation can begin before editing is finished; publication requires final approval. The chapter layers below do not change. [See the launch workflow](book-launch.md). `/cover` plans the cover for that workstream once the title and subtitle are final, and keeps its files in `Cover/`.
 
 ## The six layers a chapter moves through
 
