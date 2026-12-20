@@ -1,13 +1,15 @@
 ---
 name: launch-plan
-description: Build or revise a business book's publishing, launch and evergreen marketing plan from its reader, promise, business goals, resources and readiness
-argument-hint: "[optional: planning notes or a source file]"
+description: Build, challenge or revise a business book's publishing, launch and evergreen marketing plan from its reader, promise, business goals, resources and readiness
+argument-hint: "[challenge] [optional planning notes or source file]"
 disable-model-invocation: true
 ---
 
 Job: build a practical launch plan for this author's book. This is a parallel workstream, not a new chapter layer. Start early, but do not publish before the author approves the finished book. Do not rewrite manuscript material.
 
 1. Read `CLAUDE.md`, `00 Start Here.md`, `01 Planning/Book Brief.md`, `01 Planning/Decisions.md`, `01 Planning/Book Status.md` and the last five lines of `01 Planning/Session Log.md`. Read `01 Planning/Book Launch Plan.md` if it exists, and the [plan template](launch-plan-template.md). Consult `Research/Comparable Books.md` and `Bonuses/Bonus Status.md` only as needed. If the argument names a file, read it. Never publish or expose private author material.
+If the first argument is `challenge`, treat the remaining argument as the optional source. Review that plan or the existing project plan using [the launch challenge](challenge.md). If neither exists, ask for the plan. Return the assessment in chat and stop before interviews or any file changes.
+
 2. Interview the author one question at a time, skipping questions already answered in the project. Establish:
    - Business goal (authority, reader impact, sales, leads, speaking, program enrollment or another outcome), success measures and time horizon.
    - Reader, recognizable pain, promise, differentiation, comparable books and the next useful step after reading.
@@ -25,7 +27,7 @@ Job: build a practical launch plan for this author's book. This is a parallel wo
    - A budget distinguishing editorial/production costs, owned assets, promotion tests and reserve. Separate book-sales economics from downstream business economics. Set test, stop and scale criteria, including contribution margin and attributable outcomes; do not promise bestseller status or revenue.
    - A tracked reader journey with one useful next step, consent-aware follow-up, distinct partner links, sales/listening/community metrics where applicable, and a 14/30/60/90-day review cadence. Distinguish downloads, people, completions, leads and actual revenue. Use conservative scenarios rather than forecasts without evidence.
    - A prioritized execution backlog with owner, relative deadline, dependency, acceptance criterion and status. Every task must have a measurable done condition.
-5. Show the author a concise summary of the proposed plan, assumptions and unresolved decisions. Ask what to change before writing. Do not treat proposed prices, dates or budgets as approved. If the author explicitly requests a draft without approval, save it marked draft; only record confirmed decisions in `Decisions.md`.
+5. Run [the launch challenge](challenge.md) on the proposal. Include its verdict and three priority fixes in the summary and carry the findings into the plan template. Show the author a concise summary of the proposed plan, assumptions and unresolved decisions. Ask what to change before writing. Do not treat proposed prices, dates or budgets as approved. If the author explicitly requests a draft without approval, save it marked draft; only record confirmed decisions in `Decisions.md`.
 6. Write or update `01 Planning/Book Launch Plan.md` using the template. Preserve existing confirmed decisions, author edits, task statuses and historical measurements. If a new recommendation conflicts with a decision, flag it rather than silently changing it. Keep the plan and private research in the author's project, not a shared or public toolkit repository.
 7. Update the launch section in `01 Planning/Book Status.md` and `00 Start Here.md` with current status, blockers, the next launch action and a link to the plan. Append confirmed decisions to `01 Planning/Decisions.md` and one session-log entry. Do not change chapter layers, drafts, evidence or the Blueprint unless separately requested.
 
