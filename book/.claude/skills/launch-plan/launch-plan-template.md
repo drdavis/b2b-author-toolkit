@@ -110,3 +110,17 @@ Record confirmed decisions in [[Decisions]]. List unresolved decisions, assumpti
 
 | Open item | Owner | Next verification / decision |
 | --- | --- | --- |
+
+## 14. Launch challenge
+
+Record the review date, primary outcome, publication readiness and promotion scope per title. Include the strongest counterargument and what would change the decision.
+
+| Test | Status and evidence | Assumption or downside | Decision |
+|---|---|---|---|
+| Minimum campaign and expanded options | | | |
+| Timely readers and voluntary reviews by title | | | |
+| Shared calendar and owner capacity | | | |
+| Reader journey and business arithmetic | | | |
+| Primary channel through month 12 | | | |
+
+Show the calculations, fallback and what to preserve. Link the top three fixes to backlog owners, deadlines and completion tests.
