@@ -98,6 +98,13 @@ Type these in Claude's Code tab with your book folder open.
 | Publishing and launch | `/launch-plan` | Builds or revises a business-focused publication, promotion and evergreen plan, with a budget, readiness gates and an execution backlog |
 | | `/cover` | Plans the cover before a designer starts: the brief, the back-cover copy, a shelf test at thumbnail size, the spine estimate and dated specs; then checks the designer's concepts |
 | | `/book-to-business` | Chandler Bolt's four steps for turning the book into business: the offer first, next steps inside the book, the launch, and a year of using the book as your business card |
+| | `/book-launch-audit` | Challenge a launch plan and rank the top risks |
+| | `/book-launch-team` | Plan advance copies and voluntary reader outreach |
+| | `/book-launch-calendar` | Check launch dates against workload and dependencies |
+| | `/book-reader-journey` | Test the path from reading to a useful next step |
+| | `/book-appearances` | Plan podcast pitches, bookings and author events |
+| | `/book-year-one` | Build a year of measurable book promotion |
+| | `/book-launch-event` | Plan a launch party, reader session or relaunch |
 | Run it | `/status` | Where the book stands, which step each chapter is at, and the single most useful next step |
 | | `/wrap` | Ends the session and updates the status pages and log |
 | | `/lint` | Monthly health check: gaps, contradictions, loose ends |
