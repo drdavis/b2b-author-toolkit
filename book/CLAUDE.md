@@ -47,6 +47,14 @@ This folder is the working home of [Author name]'s book. Read this file before d
 - Never invent interviews, numbers or client stories. If a chapter needs a story that doesn't exist yet, write `[STORY NEEDED: ...]` and add it to the chapter's `## Still needed` list.
 - After any job that adds or changes quotes, run the quote checker: `python3 -I .claude/skills/check-chapter/check_quotes.py "$PWD"`. It prints `[]` when every quote matches. Fix anything it lists before finishing.
 
+## Research tools
+- All online research runs on Exa: `web_search_exa` finds pages and `web_fetch_exa` opens them. `.mcp.json` in this folder connects it, and the author approves it once. If Claude already has Exa from somewhere else, use that one.
+- Search by describing the page you want in a sentence. Exa matches meaning, so a string of keywords finds less.
+- A search result is a lead. Open the page with `web_fetch_exa` before you quote it or use a number from it.
+- If Exa isn't connected, stop and tell the author to approve it (see "Exa" in the toolkit's getting-started guide). Use another search tool only when the author says so, or for a page Exa can't open.
+- Every run note says which tool found each source.
+- Exa is an outside service. Never put a client's or an interviewee's name, or anything from a transcript, in a search.
+
 ## Theme codes
 The problems the reader has, coded so every quote and story can be sorted. `/setup-book` writes these with the author.
 A [theme]; B [theme]; C [theme]; D [theme]; E [theme]; F [theme]; G [theme]; H [theme]; I [theme]; J other.
