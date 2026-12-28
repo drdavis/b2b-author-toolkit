@@ -2,6 +2,8 @@
 
 A business book can help readers, build authority, generate business opportunities and sell copies. Decide which outcomes matter before choosing promotional tactics.
 
+Run `/launch-plan challenge` for a read-only assessment of the current plan. Append a file path to review a different plan. It reports whether each title is ready to publish, which promotions are supported by evidence, where resources overlap and which three changes matter most. See [the checks and worked examples](../book/.claude/skills/launch-plan/challenge.md). The regular planning workflow also runs these checks before asking for approval.
+
 Run `/launch-plan` from Claude's Code tab with your book folder open. Start when you know your reader and promise; you do not need a finished manuscript. The skill reads your existing decisions, asks only what is missing, proposes a strategy, and saves the working plan to `01 Planning/Book Launch Plan.md` after approval. Run it again to revise the plan as you learn. It works for one book or multiple related books.
 
 | Workstream | What you will plan |
