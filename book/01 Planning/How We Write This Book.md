@@ -18,6 +18,8 @@ The method every shortcut follows. Change it to fit your book, but change it her
 
 Steps 4 and 5 run side by side, and steps 4 to 6 repeat as material arrives: draft before every interview is in, and refine when two or three new pieces have piled up. Research comes before refining so one revision takes in both, and so a claim that doesn't hold up gets cut before it's polished.
 
+**Last of all, the copy edit.** When a chapter is checked and nothing in it is going to move, `/copy-edit N` makes every page clear on one read. It asks for your rules once, tries them on one chapter, and keeps a change log and a style sheet. Do it before the book is laid out, because it changes nearly every page.
+
 ## Ways to get the words out
 For the first draft and beyond. Mix these chapter by chapter.
 
