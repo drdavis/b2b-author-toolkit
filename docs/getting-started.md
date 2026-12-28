@@ -21,7 +21,7 @@ Claude asks before it changes things. The first time it wants to edit a file or 
 
 1. On the toolkit's GitHub page, click the green **Code** button, then **Download ZIP**. Unzip it.
 2. Copy the `book` folder into your vault and rename it after your book, like `My Book`.
-3. The folder has a hidden `.claude` folder inside it. That's where the shortcuts live, and it comes along when you copy the folder. To see it on a Mac, press **Cmd+Shift+.** in Finder.
+3. The folder has a hidden `.claude` folder inside it. That's where the shortcuts live, and it comes along when you copy the folder. To see it on a Mac, press **Cmd+Shift+.** in Finder. A second hidden file, `.mcp.json`, connects Exa, the search tool the research shortcuts use.
 
 Your book folder now looks like this:
 
@@ -39,6 +39,7 @@ My Book/
 │   ├── Sources/
 │   ├── Author/Samples/    your own writing, for /voice-capture
 │   └── Online/
+├── .mcp.json              connects Exa, the research search tool
 └── .claude/               the shortcuts (skills) and checking agents
 ```
 
@@ -46,6 +47,7 @@ My Book/
 
 1. In the Claude app, go to the **Code** tab and start a new session.
 2. When it asks for a folder, pick your **book folder** (not the whole vault). The shortcuts only load when Claude opens the folder that contains `.claude`.
+   **Exa:** if Claude asks whether to use the `exa` server from this folder, say yes. It's how the research shortcuts search the web and open pages. It's free to start, and there's no account to set up. If you research a lot, Exa may tell you you've hit the free limit. Its message says how to get a free key of your own. The key goes in `.mcp.json`, so don't share that file afterward. If a research shortcut says Exa isn't connected, start a new session in your book folder and approve it then.
 3. Type `/mind-map` and press Enter.
 
 Talk through everything you know about the book, in any order, typed or dictated: who it's for, the problem, the stories you keep telling, your framework, chapter ideas. Claude sorts it into branches, asks about the gaps, shows you the result and, once you say it's right, draws it as `01 Planning/Book Mind Map.canvas`. Open that file in Obsidian to see the whole book on one page.

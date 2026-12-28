@@ -10,7 +10,7 @@ Before anything else, read `00 Start Here.md`, `01 Planning/Decisions.md`, `01 P
 Job: an online research run, focused on **$ARGUMENTS** if given, otherwise on the chapters with the biggest evidence gaps.
 
 1. Read the latest note in `Research/Online/Runs/` and repeat its searches and method so runs can be compared. If this is the first run, write the method down first: where to search, what search terms, what counts as the reader.
-2. Search with whatever tools this session has (web search, Apify, a Reddit or X connector). If none can reach the sources, say so and stop rather than guessing.
+2. Search with Exa, following "Research tools" in CLAUDE.md: `web_search_exa` to find the posts, then `web_fetch_exa` to open each one and copy its exact text. Some Reddit, X and LinkedIn pages won't open. For those, use a Reddit or X connector or Apify if this session has one, and say so in the run note. A post nobody could open doesn't go in the file. If Exa isn't connected, stop and say so.
 3. Save what you found to `Research/Online/posts.csv` (date, platform, handle, link, exact text), skipping anything already there.
 4. Use the **research-coder** agent to code new posts by theme, reader fit and chapter.
 5. Write a run note in `Research/Online/Runs/YYYY-MM-DD.md` with counts, what's new, and the best lines.

@@ -61,7 +61,7 @@ The full walkthrough, with every click, is in **[docs/getting-started.md](docs/g
 2. **Outline** it, one note per chapter.
 3. **Write a first draft** of each chapter: write it, dictate it, or teach it live in a workshop and bring the recording in. Gaps stay marked, never invented. If you teach it, the workshops also settle the final outline.
 4. **Interview** people who match your reader, to capture stories and exact quotes and to test whether each chapter's idea holds up.
-5. **Research quotes and statistics**, each one read at its source, with ready endnotes.
+5. **Research quotes and statistics** with [Exa](https://exa.ai), each one read at its source, with ready endnotes.
 6. **Refine** each chapter, taking in the interviews and the research in one revision.
 7. **Check** every quote against its source, every number for its date, and every page for AI-sounding writing.
 
