@@ -93,6 +93,7 @@ Type these in Claude's Code tab with your book folder open.
 | | `/ingest-source file` | Reads an article, report or PDF and feeds what's useful into the chapters |
 | 6. Refine | `/quote-plan` | Places one key quote, one anchor and at most three interview voices in each chapter |
 | | `/revise N notes` | Applies your notes and the new material as a new version; nothing is overwritten |
+| | `/figures N` | Finds where chapter N needs a figure and draws it in black and white at print size; for a fable too, each figure paired with the nonfiction one that shows the same model |
 | 7. Check | `/check-chapter N` | An independent agent checks every quote, number and rule |
 | | `/humanizer` | Rewrites AI-sounding passages so they read like you, without changing what they say |
 | | `/copy-edit N` | The final edit, after the checks: every page clear on one read, hard-to-follow quotes made clear, with a change log and a style sheet |
