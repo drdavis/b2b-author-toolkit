@@ -109,7 +109,7 @@ Then, for each chapter:
 - **Interview** people who match your reader, to capture stories and test the chapter's idea: `/prep-interview Name`, the call, then `/ingest-interview Name`.
 - **Research quotes and statistics** with `/research-stats`: published numbers, each read at its source, with ready endnotes.
 - **Refine** with `/revise N`, taking in the interviews and research in one new version.
-- **Check** with `/check-chapter N` before you call the chapter done.
+- **Check** with `/check-chapter N` and `/fact-check N` before you call the chapter done.
 
 ## 9. The day you settle on a title, buy the domain
 
