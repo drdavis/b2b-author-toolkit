@@ -103,6 +103,7 @@ Type these in Claude's Code tab with your book folder open.
 | | `/wrap` | Ends the session and updates the status pages and log |
 | | `/lint` | Monthly health check: gaps, contradictions, loose ends |
 | | `/bonus Name` | Plans or builds a reader bonus: an assessment, worksheet or checklist |
+| | `/dedication` | Writes the dedication page: one person or a small circle, one true reason, a sentence or two |
 
 For the publication and launch workflow, see **[Planning your book launch](docs/book-launch.md)**. The seven manuscript steps remain unchanged; launch preparation runs alongside them. `/book-to-business` follows the steps in Chandler Bolt's *Millionaire Author Plan* videos (Self-Publishing School), put in our own words and fitted to this toolkit's rules; it makes no income promise.
 
