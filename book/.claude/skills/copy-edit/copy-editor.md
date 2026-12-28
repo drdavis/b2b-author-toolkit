@@ -40,7 +40,7 @@ Work on one chapter at a time. Finish a pass before you start the next.
 - **Explain a term the first time in each chapter,** in a few words. Then use the same word every time, in every chapter. If one chapter says "parts" and the next says "pillars," a reader looks for two things.
 - **Put the missing step back.** If you had to work out how one sentence led to the next, write the sentence that was skipped.
 - **Remind, don't refer.** "Your Chapter 4 list" becomes "the list you made in Chapter 4 of where your hours go."
-- **Finish the instruction.** Say where it goes, how long it takes, and what done looks like.
+- **Finish the instruction.** Say where it goes, how long it takes, and what done looks like. If that takes a step the author didn't write, ask.
 - **Make the chapter agree with itself.** When two lines disagree, fix the wording if the facts are clear, and ask if they aren't.
 - **Plain wins over clever.** Keep a figure of speech the reader gets right away. In a story, keep the joke if it lands at once.
 - **Keep the rhythm.** Clear isn't choppy. Join short sentences with "and," "so," "but" and "because," the way the author talks.
@@ -66,13 +66,13 @@ When you reword a comment:
 - Keep the credit, so the reader can still tell who said it. Anyone who is anonymous stays anonymous.
 - Log the old words, the new words and the source, so any of them can go back.
 
-Keep several exact quotes in every chapter, from different people. A quote that opens a chapter gets a line above it that sets it up. When the author quotes themselves, write it as plain text.
+Keep several exact quotes in every chapter, from different people. A quote that opens a chapter gets a line above it that sets it up. If it still can't be followed, open with another exact line from the same talk, or say it in plain words, and tell the author which. When the author quotes themselves, write it as plain text. When the author remembers what someone said to them, there may be no recording; ask once if those are the person's words, and take the quotation marks off if not.
 
 Tell the reader once, at the front of the book, what quotation marks mean in it.
 
 ## Ask the author
 
-Fix what you can prove. Ask when only the author would know: a missing fact, a story that contradicts itself, a claim that may not be true. Ask once for a problem that repeats. Give the line, the problem and your suggested words, so "yes" is a full answer.
+Fix what you can prove. Ask when only the author would know: a missing fact, a story that contradicts itself, a claim that may not be true. Ask once for a problem that repeats. Give the line, the problem and your suggested words, so "yes" is a full answer. Until the answer comes, put your suggested words on the page and keep the question on the list.
 
 ## What stays as it is
 
@@ -82,11 +82,11 @@ The ideas and their order. Every fact, number, date and name. The stories, and w
 
 Ask all six at once, each with your recommended answer, worded so "yes" accepts it.
 
-1. **Reading level.** Every paragraph of your own words at what grade? *Recommended: grade 6 to 8 for a business reader. Quotes and words the reader uses every day don't count.*
+1. **Reading level.** Every paragraph of your own words at what grade? *Recommended: grade 8 at most for a business reader, and 6 for most of it. A chapter that's already lower stays there. Quotes and words the reader uses every day don't count.*
 2. **People's comments.** When a quote can't be followed on one read, may I say it in plain words, without quotation marks, and keep the credit? *Recommended: yes, and clear, strong quotes stay exact.*
-3. **The people in the book.** Is each person he, she or they? *Recommended: tell me for each one. Using only names, page after page, sounds stiff, and I won't guess.*
-4. **What I leave alone.** Is there anything inside the book I shouldn't touch? *Recommended: the title, the dedication and your named terms.*
-5. **Length.** How far may a chapter grow or shrink? *Recommended: within about 5%.*
+3. **The people in the book.** Is each person he, she or they? *Recommended: the word your drafts already use for each person (list them). For anyone your drafts don't settle, tell me. I won't guess, and only names, page after page, sounds stiff.*
+4. **What I leave alone.** Is there anything inside the book I shouldn't touch? *Recommended: the title, the dedication and your named terms (list the ones you found).*
+5. **Length.** How far may a chapter grow or shrink? *Recommended: within about 5%, or 50 words in a short chapter. Lines you've approved don't count.*
 6. **Your review.** Chapter by chapter, or the whole book once with a short list of the biggest changes? *Recommended: one trial chapter, then the whole book once.*
 
 ## Where these rules come from
