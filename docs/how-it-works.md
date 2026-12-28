@@ -85,6 +85,16 @@ python3 -I .claude/skills/check-chapter/check_quotes.py "$PWD"
 
 Each session does one thing (ingest one interview, brief one chapter, draft one chapter) and ends with `/wrap`. That keeps Claude's working memory clean and keeps the Session Log honest, and the Session Log becomes a record of how the whole book got built.
 
+## The final copy edit
+
+`/copy-edit N` comes last, when a chapter is written, checked and ready to lay out. It has one test: would your reader get this sentence on one read, at the end of a long day? It works in passes. First it reads the chapter without touching it. Then it fixes the meaning, the comments people gave you, the reading level and the small things that have to match, and it reads the result aloud.
+
+People talk in half sentences, and an exact quote can make a smart person hard to follow. So a clear, strong quote stays exact. A muddled one goes into plain words with the quotation marks off and the credit kept. Quotation marks always mean the person said exactly that.
+
+It asks you six questions once, tries the rules on a single chapter, and waits for your yes before it does the rest. Two fresh readers check each new version: one says where they had to read twice, and the other compares it with the old one to be sure no fact moved. Every change goes in `01 Planning/Copy Edit Log.md`, with the old words beside the new ones, so anything can go back. `01 Planning/Style Sheet.md` keeps the spellings and numbers the same from the first page to the last.
+
+The rules themselves are in `.claude/skills/copy-edit/copy-editor.md`. You can paste that file into any AI with a chapter under it.
+
 ## Making it yours
 
 Everything is plain text, so change anything:

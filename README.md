@@ -95,6 +95,7 @@ Type these in Claude's Code tab with your book folder open.
 | | `/revise N notes` | Applies your notes and the new material as a new version; nothing is overwritten |
 | 7. Check | `/check-chapter N` | An independent agent checks every quote, number and rule |
 | | `/humanizer` | Rewrites AI-sounding passages so they read like you, without changing what they say |
+| | `/copy-edit N` | The final edit, after the checks: every page clear on one read, hard-to-follow quotes made clear, with a change log and a style sheet |
 | Publishing and launch | `/launch-plan` | Builds or revises a business-focused publication, promotion and evergreen plan, with a budget, readiness gates and an execution backlog |
 | | `/cover` | Plans the cover before a designer starts: the brief, the back-cover copy, a shelf test at thumbnail size, the spine estimate and dated specs; then checks the designer's concepts |
 | | `/book-to-business` | Chandler Bolt's four steps for turning the book into business: the offer first, next steps inside the book, the launch, and a year of using the book as your business card |
